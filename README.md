@@ -1,16 +1,121 @@
-# React + Vite
+# 🎵 Music Playlist Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Music Playlist Manager built with React, Vite, and Tailwind CSS. Manage your favourite songs, create custom playlists, and enjoy a simple music player experience.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🎵 Browse songs with title, artist, genre, and duration.
+- 🔍 Search songs by title or artist.
+- 🎼 Filter songs by genre.
+- ➕ Create custom playlists.
+- ✏️ Rename existing playlists.
+- 🗑️ Delete playlists with confirmation.
+- 🎧 Add and remove songs from playlists.
+- 🚫 Prevent duplicate songs.
+- ↕️ Reorder playlist songs using up/down buttons.
+- ▶️ Play, pause, next, and previous controls.
+- ⏱️ Display total playlist duration and song count.
+- 💾 Save playlists using Local Storage.
+- 📱 Responsive design for mobile, tablet, and desktop.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- Axios
+- Lucide React
+- Local Storage
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+music-playlist-manager/
+│
+├── public/
+│   └── songs.json
+│
+├── src/
+│   ├── components/
+│   │   ├── common/
+│   │   ├── layout/
+│   │   ├── player/
+│   │   ├── playlists/
+│   │   └── songs/
+│   │
+│   ├── context/
+│   ├── pages/
+│   ├── services/
+│   ├── utils/
+│   │
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
+
+## 🚀 Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/saini06vivek/music-playlist-manager.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd music-playlist-manager
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 📂 Data Management
+
+- Song data is fetched from `public/songs.json` using Axios.
+- Playlist information is stored in browser Local Storage.
+- Created playlists remain saved after refreshing the page.
+
+## 🎮 Music Player
+
+The application includes simulated music playback controls:
+
+- Play / Pause
+- Next Song
+- Previous Song
+
+**Note:** Actual audio streaming is not implemented.
+
+## 👨‍💻 Author
+
+**Vivek Saini**
+
+GitHub: [@saini06vivek](https://github.com/saini06vivek)
+
+## 📄 License
+
+This project was created for educational and frontend development purposes.
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
