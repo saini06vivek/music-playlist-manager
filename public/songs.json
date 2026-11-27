@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "duration": 200
+  },
+  {
+    "id": 2,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 233
+  },
+  {
+    "id": 3,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "genre": "Pop",
+    "duration": 285
+  },
+  {
+    "id": 4,
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "genre": "Pop Rock",
+    "duration": 257
+  },
+  {
+    "id": 5,
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "genre": "Pop",
+    "duration": 235
+  },
+  {
+    "id": 6,
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "genre": "Hip-Hop",
+    "duration": 326
+  },
+  {
+    "id": 7,
+    "title": "Mockingbird",
+    "artist": "Eminem",
+    "genre": "Hip-Hop",
+    "duration": 251
+  },
+  {
+    "id": 8,
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "genre": "R&B",
+    "duration": 230
+  },
+  {
+    "id": 9,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "genre": "Romantic",
+    "duration": 263
+  },
+  {
+    "id": 10,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "duration": 204
+  },
+  {
+    "id": 11,
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "duration": 187
+  },
+  {
+    "id": 12,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "genre": "Pop",
+    "duration": 203
+  },
+  {
+    "id": 13,
+    "title": "Happier",
+    "artist": "Marshmello",
+    "genre": "Electronic",
+    "duration": 214
+  },
+  {
+    "id": 14,
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "genre": "Electronic",
+    "duration": 212
+  },
+  {
+    "id": 15,
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "genre": "Pop",
+    "duration": 226
+  }
+]
